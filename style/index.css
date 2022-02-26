@@ -1,0 +1,54 @@
+body {
+    background-image: url("../img/index_background.jpg");
+}
+
+#content {
+    padding: 50px
+    
+}
+
+.index, .subindex {
+    padding: 20px;
+}
+
+.title_link {
+    font-size: 40px;
+    color: #000000;
+    text-decoration: none;
+}
+
+.subtitle_link {
+    font-size: 20px;
+    color: #666666;
+    text-decoration: none;
+}
+
+a.title_link:hover {
+    color: #a6913c;
+}
+
+a.subtitle_link:hover {
+    color: #a6913c;
+}
+
+p {
+    text-align: justify;
+}
+
+footer {
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(20px);
+    bottom: 0;
+    right: 0;
+    left: 0;
+    padding: 20px;
+}
+
+footer p {
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
