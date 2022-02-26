@@ -3,32 +3,64 @@ body {
 }
 
 #content {
-    padding: 50px
-    
+	padding: 50px;
 }
 
-.index, .subindex {
-    padding: 20px;
+.menu {
+    background-color: rgba(0, 0, 0, 0.6);
+	text-align:center;
+	top:0;
 }
 
-.title_link {
-    font-size: 40px;
-    color: #000000;
-    text-decoration: none;
+.menu::after {
+	/* «clearfix», pour que le menu contienne les flottants */
+	display: block;
+	content: "";
+	clear: both;
 }
 
-.subtitle_link {
-    font-size: 20px;
-    color: #666666;
-    text-decoration: none;
+.menu .categorie {
+	display: inline-block;
+	vertical-align: top;
+	width: 25%;
+	float: left;
+	position: relative;	
 }
 
-a.title_link:hover {
-    color: #a6913c;
+.menu .categorie ul {
+	display: none;
+	position: absolute;
+	width: 100%;
 }
 
-a.subtitle_link:hover {
-    color: #a6913c;
+.menu .categorie:hover ul {
+	display: block;
+    background-color: rgba(0, 0, 0, 0.6);
+	border-radius: 0 0 15px 15px;
+}
+
+.menu h1,
+.menu a {
+	display: inline-block;
+	margin: 0;
+	padding: .5em 1.5em;
+	font-size: 30px;
+	color: white;
+	text-decoration: none;
+	box-sizing: border-box;
+	white-space: nowrap	
+}
+
+.menu a {
+	font-size: 20px;
+}
+
+.menu .categorie:hover h1{
+	color: gold;
+}
+
+.menu .subindex:hover a{
+	color: gold;
 }
 
 p {
