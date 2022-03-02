@@ -3,64 +3,64 @@ body {
 }
 
 #content {
-	padding: 50px;
+    padding: 50px;
 }
 
 .menu {
     background-color: rgba(0, 0, 0, 0.6);
-	text-align:center;
-	top:0;
+    text-align:center;
+    top:0;
 }
 
 .menu::after {
-	/* «clearfix», pour que le menu contienne les flottants */
-	display: block;
-	content: "";
-	clear: both;
+    /* «clearfix», pour que le menu contienne les flottants */
+    display: block;
+    content: "";
+    clear: both;
 }
 
 .menu .categorie {
-	display: inline-block;
-	vertical-align: top;
-	width: 25%;
-	float: left;
-	position: relative;	
+    display: inline-block;
+    vertical-align: top;
+    width: 25%;
+    float: left;
+    position: relative;	
 }
 
 .menu .categorie ul {
-	display: none;
-	position: absolute;
-	width: 100%;
+    display: none;
+    position: absolute;
+    width: 100%;
 }
 
 .menu .categorie:hover ul {
-	display: block;
+    display: block;
     background-color: rgba(0, 0, 0, 0.6);
-	border-radius: 0 0 15px 15px;
+    border-radius: 0 0 15px 15px;
 }
 
 .menu h1,
 .menu a {
-	display: inline-block;
-	margin: 0;
-	padding: .5em 1.5em;
-	font-size: 30px;
-	color: white;
-	text-decoration: none;
-	box-sizing: border-box;
-	white-space: nowrap	
+    display: inline-block;
+    margin: 0;
+    padding: .5em 1.5em;
+    font-size: 30px;
+    color: white;
+    text-decoration: none;
+    box-sizing: border-box;
+    white-space: nowrap	
 }
 
 .menu a {
-	font-size: 20px;
+    font-size: 20px;
 }
 
 .menu .categorie:hover h1{
-	color: gold;
+    color: gold;
 }
 
 .menu .subindex:hover a{
-	color: gold;
+    color: gold;
 }
 
 p {

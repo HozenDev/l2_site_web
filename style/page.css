@@ -1,0 +1,84 @@
+body {
+    background-image: url("../img/index_background.jpg");
+}
+
+.menu {
+    position: fixed;
+    background-color: rgba(0, 0, 0, 0.7);
+    text-align:center;
+    top: 0;
+    right: 0;
+    left: 0;
+    padding: 30px 0px;
+}
+
+.menu li {
+    display: inline-block;
+    vertical-align: middle;
+    position: relative;
+}
+
+
+.menu h1,
+.menu a {
+    color: white;
+    display: inline-block;
+    text-decoration: none;
+    white-space: nowrap;    
+}
+
+.menu .page_title {
+    font-size: 200%;
+    padding-right: 5rem;
+}
+
+.menu .page_title h1 {
+    color: gold;
+}
+
+.menu .accueil {
+    font-size: 150%;
+    padding-right: 10rem;
+    vertical-align: bottom;
+}
+
+.menu .index {
+    font-size: 100%;
+    padding-right: 4rem;
+    vertical-align: bottom;    
+}
+
+.menu a:hover {
+    color: gold;
+}
+
+.menu a:visited {
+    color: silver;
+}
+
+.foot {
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.6);
+    bottom: 0;
+    right: 0;
+    left: 0;
+    padding: 20px;
+}
+
+.foot li {
+    display: inline-block;
+}
+
+.foot p {
+    color: white;
+}
+
+.foot .foot_title {
+    color: gold;
+    font-size: 200%;
+}
+
+.foot .author #author_1 {
+    color: ;
+    font-size: 120%;
+}
