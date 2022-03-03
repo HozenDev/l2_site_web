@@ -39,7 +39,7 @@ body {
     border-radius: 0 0 15px 15px;
 }
 
-.menu h1,
+.menu .title,
 .menu a {
     display: inline-block;
     margin: 0;
@@ -55,7 +55,7 @@ body {
     font-size: 20px;
 }
 
-.menu .categorie:hover h1{
+.menu .categorie:hover .title{
     color: gold;
 }
 
