@@ -1,6 +1,7 @@
 body {
-    background-image: url("../img/index_background.jpg");
-    background-attachment: fixed;
+    /* background-image: url("../img/index_background.jpg"); */
+    /* background-attachment: fixed; */
+    background: url(../img/index_background.jpg) no-repeat center center fixed;     
 }
 
 #content main {
@@ -54,22 +55,26 @@ main h2 {
     align-items: center;
 }
 
+.album:hover .coverAlbum {
+    border-radius: 0;
+    transition: all .5s ease-in-out;        
+}
+
 .coverName {
     font-size: 200%;
 }
 
 .coverAlbum {
     width: 20rem;
-    height: auto;
+    height: 20rem;
     border-radius: 12rem;
     padding: 2rem;
     margin: 2rem;
     transition: all .5s ease-in-out;
 }
 
-.coverAlbum:hover {
-    border-radius: 0;
-    transition: all .5s ease-in-out;    
+.red {
+    color: red;
 }
 
 .menu {
@@ -89,7 +94,7 @@ main h2 {
 }
 
 
-.menu h1,
+.menu h3,
 .menu a {
     color: white;
     display: inline-block;
@@ -102,7 +107,7 @@ main h2 {
     padding-right: 5rem;
 }
 
-.menu .page_title h1 {
+.menu .page_title h3 {
     color: gold;
 }
 
