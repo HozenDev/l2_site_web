@@ -1,0 +1,53 @@
+.navbar {
+    position: fixed;
+    background-color: rgba(0, 0, 0, 0.7);
+    text-align:center;
+    top: 0;
+    right: 0;
+    left: 0;
+    padding: 20px 0px;
+}
+
+.navbar li {
+    display: inline-block;
+    vertical-align: middle;
+    position: relative;
+}
+
+
+.navbar h3,
+.navbar a {
+    color: white;
+    display: inline-block;
+    text-decoration: none;
+    white-space: nowrap;    
+}
+
+.navbar .page_title {
+    font-size: 200%;
+    padding-right: 5rem;
+}
+
+.navbar .page_title h3 {
+    color: gold;
+}
+
+.navbar .accueil {
+    font-size: 150%;
+    padding-right: 10rem;
+    vertical-align: middle;
+}
+
+.navbar .index {
+    font-size: 100%;
+    padding-right: 4rem;
+    vertical-align: middle;    
+}
+
+.navbar a:hover {
+    color: gold;
+}
+
+/* .navbar a:visited { */
+/*     color: silver; */
+/* } */

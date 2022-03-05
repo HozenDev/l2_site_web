@@ -1,0 +1,10 @@
+/* Définition du style d'un article */
+
+/* header article style */
+@import url("article_header.css");
+
+/* body article style */
+@import url("article_body.css");
+
+/* footer style */
+@import url("footer.css");
