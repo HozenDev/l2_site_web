@@ -1,7 +1,11 @@
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     /* background-image: url("../img/index_background.jpg"); */
     /* background-attachment: fixed; */
-    background: url(../img/index_background.jpg) no-repeat center center fixed;     
+    background: url(../img/index_background.jpg) no-repeat center center fixed;
 }
 
 #content main article {
@@ -13,7 +17,13 @@ body {
     margin-bottom: 50px;
     padding: 50px;
     border-radius: 20px;
-    box-shadow: 0 0 3rem black;
+    box-shadow: 0 0 1rem black;
+    transition: box-shadow, 1s;
+}
+
+#content main article:hover {
+    box-shadow: 0 1rem 3rem black;
+    transition: box-shadow, 1s;
 }
 
 #content main article:first-child {

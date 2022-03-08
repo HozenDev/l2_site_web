@@ -6,6 +6,12 @@
     right: 0;
     left: 0;
     padding: 20px 0px;
+    transition: 1s;
+}
+
+.navbar:hover {
+    background-color: rgba(0, 0, 0, 0.9);    
+    transition: 1s;
 }
 
 .navbar li {

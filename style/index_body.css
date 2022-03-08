@@ -33,11 +33,18 @@ body {
     height: 10rem;
     object-fit: cover;    
     border-radius: 6rem;
-    transition: transform .5s ease-in-out;    
+    animation: rotation 1s linear infinite;    
+    animation-play-state: paused;    
+}
+
+@keyframes rotation {
+    100% {
+	transform: rotate(1turn);
+    }
 }
 
 .image img:hover {
-    transform: rotate(360deg);
+    animation-play-state: running;
 }
 
 .menu .categorie {
