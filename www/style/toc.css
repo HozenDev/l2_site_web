@@ -1,0 +1,91 @@
+#content #table_of_contents {
+    margin-top: 100px;
+    margin-right: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#content #table_of_contents > ul {
+    box-sizing: border-box;
+    margin-top: 8em;
+    background-color: #f5f5f5;
+    border-radius: 1rem;
+    /* border: solid 3px black; */
+    padding: 1em;
+    box-shadow: 0 0 1rem black;
+    transition: box-shadow, 1s;
+    width: 20rem;
+}
+
+#content #table_of_contents > ul:hover {
+    box-shadow: 0 1rem 3rem black;
+    transition: box-shadow, 1s;    
+}
+
+#content #table_of_contents > h1 {
+    box-sizing: border-box;
+    position: fixed;
+    width: 20rem;
+    background-color: #f5f5f5;
+    padding: 1em;
+    border-radius: .5rem;
+    /* border: solid 3px black; */
+    box-shadow: 0 0 1rem black;
+    transition: box-shadow, 1s;    
+}
+
+#content #table_of_contents > h1:hover {
+    box-shadow: 0 1rem 3rem black;
+    transition: box-shadow, 1s;    
+}
+
+#content #table_of_contents > ul > li {
+    margin-top: 1em;
+}
+
+#content #table_of_contents > ul > li:first-child {
+    margin-top: 0;
+}
+
+#content #table_of_contents h1 {
+    font-size: 150%;
+}
+
+#table_of_contents h2 {
+    font-size: 150%;
+}
+
+#table_of_contents h3 {
+    margin: .75em;
+    margin-left: 1em;
+    font-size: 125%;
+}
+
+#table_of_contents h3::before {
+    content: "►";
+    padding-right: 0.2em;
+}
+
+#table_of_contents h4 {
+    margin: 0.5em;
+    margin-left: 4em;
+    font-size: 100%;
+}
+
+#table_of_contents a {
+    color: black;
+    text-decoration: none;
+}
+
+#table_of_contents a:hover {
+    color: #DDAA00;
+}
+
+@media (max-width: 1300px) {
+    #content #table_of_contents > h1,
+    #content #table_of_contents > ul {
+	width: 15rem;
+    }
+    
+}

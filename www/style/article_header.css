@@ -14,24 +14,25 @@
     transition: 1s;
 }
 
-.navbar li {
-    display: inline-block;
-    vertical-align: middle;
-    position: relative;
+.navbar ul {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
 }
 
 
 .navbar h3,
 .navbar a {
     color: white;
-    display: inline-block;
     text-decoration: none;
+    text-align: center;
     white-space: nowrap;    
 }
 
 .navbar .page_title {
     font-size: 200%;
-    padding-right: 5rem;
+    margin-right: 5rem;
 }
 
 .navbar .page_title h3 {
@@ -40,20 +41,29 @@
 
 .navbar .accueil {
     font-size: 150%;
-    padding-right: 10rem;
-    vertical-align: middle;
+    margin-right: 10rem;
 }
 
 .navbar .index {
     font-size: 100%;
-    padding-right: 4rem;
-    vertical-align: middle;    
+    margin-left: 4rem;
 }
 
 .navbar a:hover {
     color: gold;
 }
 
-/* .navbar a:visited { */
-/*     color: silver; */
-/* } */
+@media (max-width: 800px) {
+    .navbar .accueil {
+	margin-right: 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar .page_title {
+	margin-right: 0.5rem;
+    }
+    .navbar .index {
+	margin-left: 1rem;
+    }
+}

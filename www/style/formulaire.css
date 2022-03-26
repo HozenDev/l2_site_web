@@ -1,0 +1,79 @@
+form {
+    display: flex;
+    flex-wrap: wrap;    
+    justify-content: space-between;
+}
+
+form ul {
+    display: flex;
+    width: 50%;
+    align-items: center;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+
+form #form_instructions {
+    width: 100%;
+    align-items: flex-start;
+}
+
+form ul > li {
+    width: 50%;
+    padding: 2rem 0;
+    text-align: center;
+    margin: auto;
+}
+
+form ul .groupe {
+    width: 75%;
+    font-size: 200%;
+    padding: 20px;
+    border-radius: 5px;
+    color: white;    
+    margin: 10px;
+    background-color: #333333;
+    font-variant-caps: small-caps;     
+}
+
+form ul li .input_title {
+    font-size: 1rem;
+    padding: 1rem 0;
+    text-decoration: none;
+}
+
+form ul li .input_title::before {
+    content: none;
+    padding: 0;
+}
+
+form ul li h4 {
+    color: red;
+    padding-top: 0.5rem;
+    text-align: center;
+}
+
+form ul li #submit_btn {
+    padding: 1rem 2rem;
+    font-size: 1.5rem;
+    border-radius: 1rem;
+    border: 0;
+    box-shadow: 0 0 0.2rem black;
+    transition: .4s;
+}
+
+form ul li #submit_btn:hover {
+    transition: .4s;
+    box-shadow: 0 0 1rem black;
+}
+
+form ul:hover {
+    background-color: #e5e5e5;
+    border-radius: 2rem;
+    transition: .4s;
+}
+
+@media (max-width: 1020px) {
+    form ul {
+	width: 100%;
+    }
+}

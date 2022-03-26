@@ -28,12 +28,15 @@ body {
 }
 
 .image img {
+    box-sizing: border-box;
     position: absolute;
     width: 10rem;
     height: 10rem;
-    object-fit: cover;    
+    object-fit: cover;
+    border: 50px solid black;
     border-radius: 6rem;
     animation: rotation 1s linear infinite;    
+    box-shadow: 0 0 2rem black;
     animation-play-state: paused;    
 }
 
@@ -74,6 +77,12 @@ body {
     display: flex;
     flex-direction: row;
     align-items: center;
+    transition: background-color .4s;    
+}
+
+.subindex:hover {
+    background-color: rgba(0, 0, 0, 0.3);
+    transition: background-color .4s;
 }
 
 .menu .title,
@@ -88,17 +97,35 @@ body {
 
 .menu .title {
     background-color: rgba(0, 0, 0, 0.8);
-    border-radius: 1rem;    
+    border-radius: 1em;
+    font-variant-caps: small-caps;    
 }
 
 .menu a {
-    font-size: 150%;    
+    font-size: 125%;
+}
+
+li.subindex.accueil {
+    font-size: 125%;
+}
+
+li.subindex.accueil:before {
+    margin-left: 1rem;
+    content: "│";
+    color: white;
+}
+
+li.subindex.accueil:after {
+    margin-right: 1rem;
+    content: "│";
+    color: white;
 }
 
 .menu .categorie:hover .title{
     border-radius: 1rem 0 0 1rem;
     color: gold;
 }
+
 
 .menu .subindex:hover a{
     color: gold;
