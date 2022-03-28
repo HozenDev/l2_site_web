@@ -86,7 +86,8 @@ body {
 }
 
 .menu .title,
-.menu a {
+.menu .subtitle_link ,
+.menu .subindex_link{
     margin: 0;
     padding: .5em 1.5em;
     font-size: 200%;
@@ -101,7 +102,7 @@ body {
     font-variant-caps: small-caps;    
 }
 
-.menu a {
+.menu .subtitle_link {
     font-size: 125%;
 }
 
@@ -127,7 +128,7 @@ li.subindex.accueil:after {
 }
 
 
-.menu .subindex:hover a{
+.menu .subindex:hover .subtitle_link{
     color: gold;
 }
 

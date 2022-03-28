@@ -7,6 +7,7 @@
     left: 0;
     padding: 20px 0px;
     transition: 1s;
+    z-index: 2;
 }
 
 .navbar:hover {

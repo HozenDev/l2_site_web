@@ -16,6 +16,7 @@
     box-shadow: 0 0 1rem black;
     transition: box-shadow, 1s;
     width: 20rem;
+    z-index: 1;
 }
 
 #content #table_of_contents > ul:hover {
