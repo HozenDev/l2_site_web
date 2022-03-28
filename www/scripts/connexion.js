@@ -28,10 +28,14 @@ window.onload = function () {
 	if (this.readyState === XMLHttpRequest.DONE) {
 	    if (this.status === 200) {
 		let response = this.responseText;
-		document.getElementById('submit_log').style.color = "#000000"
+		if (response.includes('Bonjour')) {
+		    document.getElementById('submit_log').style.color = "#00AA00";
+		}
+		else {
+		    document.getElementById('submit_log').style.color = "";
+		}
 		document.getElementById('submit_log').innerHTML = response;
 	    } else {
-		document.getElementById('submit_log').style.color = "#000000"
 		document.getElementById('submit_log').innerHTML =
 		    "Un problème est survenu avec la requête...";
 	    }

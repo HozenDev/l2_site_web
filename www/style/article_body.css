@@ -43,7 +43,7 @@ main > #table_of_contents {
 /* ---------------------------------------------- */
 
 #content main .meta_article > article {
-    max-width: 70em;
+    max-width: 70rem;
     background-color: #f5f5f5;
     /* margin-top: 50px; */
     margin-left: auto;
@@ -60,15 +60,23 @@ main > #table_of_contents {
     transition: box-shadow, 1s;
 }
 
-#content main .meta_article > article:first-child {
+#content main .meta_article > h1 {
+    max-width: 70rem;
+
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 50px;
+    padding: 50px;
+    border-radius: 20px;
+
     margin-top: 100px;
     background-color: black;
     box-shadow: 0 0 2rem white;
     transition: all 1s ease-in-out;    
 }
 
-#content main .meta_article > article:first-child:hover {
-    max-width: 800px;
+#content main .meta_article > h1:hover {
+    max-width: 50rem;
     border-radius: 100px;
     background-color: #333333;
     transition: all .5s ease-in-out;
@@ -82,7 +90,7 @@ main > #table_of_contents {
 /* Article paragraph style */
 /* ---------------------------------------------- */
 
-main .meta_article > article p {
+main .meta_article > article > p {
     margin: 20px;
     text-align: justify;
 }
@@ -99,7 +107,7 @@ main .meta_article > article p {
     text-align:center;
 }
 
-.video-presentation iframe {
+.video-presentation > iframe {
     border: 5px solid black;
     border-radius: 10px;
     width: 70%;
@@ -118,14 +126,14 @@ strong {
 /* Article titles styles */
 /* ---------------------------------------------- */
 
-main .meta_article > article > h1,
+main .meta_article > h1,
 main .meta_article > article > h2 {
     padding: 20px;
     border-radius: 5px;
     color: white;
 }
 
-main .meta_article > article > h1 {
+main .meta_article > h1 {
     font-size: 400%;
     /* background-color: #CCCCCC; */
     font-weight: 700;
@@ -183,7 +191,8 @@ main .meta_article > article > ul > li {
 
 .album:hover .coverAlbum {
     border-radius: 0;
-    transition: all .5s ease-in-out;        
+    transition: all .5s ease-in-out;
+    border-width: .5rem;
 }
 
 .coverName {
@@ -193,11 +202,13 @@ main .meta_article > article > ul > li {
 }
 
 .coverAlbum {
+    box-sizing: border-box;
     width: 20rem;
     height: 20rem;
     border-radius: 12rem;
-    padding: 2rem;
-    margin: 2rem;
+    margin: 4rem;
+    border: 5rem solid black;
+    box-shadow: 0 0 1rem black;
     transition: all .5s ease-in-out;
 }
 
@@ -227,7 +238,9 @@ main .meta_article > article > ul > li {
     #content #table_of_contents > ul > li {
 	margin-left: 30%;	
     }
-
+    #content main .meta_article > article {
+	padding: 20px;
+    }
     .album {
 	flex-wrap: wrap;
 	justify-content: center;

@@ -7,7 +7,7 @@
 	<link rel="stylesheet" href="./style/article.css" type="text/css"
 	      media="screen" />
 	<link rel="stylesheet" href="./style/formulaire.css" type="text/css" media="screen" />
-	<script type="text/javascript" src="scripts/formulaire.js"></script>
+	<script src="scripts/formulaire.js"></script>
 	<title> Inscription </title>
     </head>
     <body id="content">
@@ -25,61 +25,71 @@
 	</header>
 	<main>
 	    <article class="meta_article">
-		<article id="page_title">
-		    <h1> Inscription </h1>
-		</article>
+		<h1> Inscription </h1>
 		<article id="formulaire">
 		    <form name="formulaire">
 			<ul>
-			    <h2 class="groupe"> Informations </h2>
+			    <li>
+				<h2 class="groupe"> Informations </h2>
+			    </li>
 			    <li>
 				<h3 class="input_title"> Nom <strong class="red"> * </strong> </h3>
 				<input type="text" name="lastname" value="" />
-				<h4 id="lastname_log"></h4>			    
+				<p id="lastname_log"></p>			    
 			    </li>
 			    <li>
 				<h3 class="input_title"> Prénom <strong class="red"> * </strong> </h3>
 				<input type="text" name="firstname"/>
-				<h4 id="firstname_log"></h4>	
+				<p id="firstname_log"></p>	
 			    </li>
 			    <li>
 				<h3 class="input_title"> Date de naissance <strong class="red"> * </strong> </h3>
 				<input type="text" name="birthdate"/>
-				<h4 id="birthdate_log"></h4>			    
+				<p id="birthdate_log"></p>			    
 			    </li>
 			</ul>
 			<ul>
-			    <h2 class="groupe"> Compte </h2>
+			    <li>
+				<h2 class="groupe"> Compte </h2>
+			    </li>
 			    <li>
 				<h3 class="input_title"> Nom d'utilisateur <strong class="red"> * </strong> </h3>
 				<input type="text" name="username"/>
-				<h4 id="username_log"></h4>
+				<p id="username_log"></p>
 			    </li>
 			    <li>
 				<h3 class="input_title"> Mot de passe <strong class="red"> * </strong> </h3>
 				<input type="text" name="userpwd"/>
-				<h4 id="userpwd_log"></h4>
+				<p id="userpwd_log"></p>
 			    </li>
 			</ul>
 			<ul>
-			    <h2 class="groupe"> Contact </h2>
+			    <li>
+				<h2 class="groupe"> Contact </h2>
+			    </li>
 			    <li>
 				<h3 class="input_title"> Email <strong class="red"> * </strong> </h3>
 				<input type="text" name="useremail"/>
-				<h4 id="useremail_log"></h4>			    
+				<p id="useremail_log"></p>  
 			    </li>
 			</ul>
 			<ul>
-			    <h2 class="groupe"> S'inscrire </h2>
+			    <li>
+				<h2 class="groupe"> S'inscrire </h2>
+			    </li>
 			    <li>
 				<button id="submit_btn" type="button">
 				    Soumettre
 				</button>
-				<h4 id="submit_log"></h4>
+				<p id="submit_log"></p>
 			    </li>
 			</ul>
-			<ul id="form_instructions">
-			    <p> <strong class="red"> * </strong> Champs obligatoires </p>
+			<ul  id="form_instructions">
+			    <li>
+				<p> <strong class="red"> * </strong>
+				    Champs obligatoires
+				</p>
+			    </li>
 			</ul>
 		    </form>		
 		</article>

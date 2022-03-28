@@ -7,7 +7,7 @@
 	<link rel="stylesheet" href="./style/article.css" type="text/css"
 	      media="screen" />
 	<link rel="stylesheet" href="./style/formulaire.css" type="text/css" media="screen" />
-	<script type="text/javascript" src="scripts/connexion.js"></script>
+	<script src="scripts/connexion.js"></script>
 	<title> Connexion </title>
     </head>
     <body id="content">
@@ -25,34 +25,36 @@
 	</header>
 	<main>
 	    <article class="meta_article">
-		<article id="page_title">
-		    <h1> Connexion </h1>
-		</article>
+		<h1> Connexion </h1>
 		<article id="formulaire">
 		    <form name="formulaire">
 			<ul>
-			    <h2 class="groupe"> Informations </h2>
+			    <li>
+				<h2 class="groupe"> Informations </h2>
+			    </li>
 			    <li>
 				<h3 class="input_title"> Pseudo </h3>
 				<input type="text" name="username" value="" />
-				<h4 id="username_log"></h4>			    
+				<p id="username_log"><p>  
 			    </li>
 			    <li>
 				<h3 class="input_title"> Mot de passe </h3>
 				<input type="text" name="userpwd"/>
-				<h4 id="userpwd_log"></h4>	
+				<p id="userpwd_log"></p>	
 			    </li>
 			</ul>
 			<ul>
-			    <h2 class="groupe"> Se connecter </h2>
+			    <li>
+				<h2 class="groupe"> Se connecter </h2>				
+			    </li>
 			    <li>
 				<button id="submit_btn" type="button">
 				    Valider
 				</button>
-				<h4 id="submit_log"></h4>
+				<p id="submit_log"></p>
 			    </li>
 			</ul>
-		    </form>		
+		    </form>	
 		</article>
 	    </article>
 	</main>
