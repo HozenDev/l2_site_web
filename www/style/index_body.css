@@ -86,8 +86,7 @@ body {
 }
 
 .menu .title,
-.menu .subtitle_link ,
-.menu .subindex_link{
+.menu .subtitle_link {
     margin: 0;
     padding: .5em 1.5em;
     font-size: 200%;
