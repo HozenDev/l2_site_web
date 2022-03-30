@@ -1,8 +1,9 @@
 window.onload = function () {
 
     document.getElementById("submit_btn").addEventListener('click', sendMessage);
-    setInterval(getMessage, 1000);
-
+    getMessage();
+    // setInterval(getMessage, 2000);
+    
     function getMessage() {
 	httpRequest = new XMLHttpRequest();
 
@@ -89,6 +90,10 @@ window.onload = function () {
 	    if (this.status === 200) {
 		let response = JSON.parse(this.responseText);
 		document.getElementById('submit_log').innerHTML = response.msg;
+
+		document.getElementsByName("usermsg")[0].value = "";
+		getMessage();
+		
 	    } else {
 		document.getElementById('submit_log').innerHTML =
 		    "Un problème est survenu avec la requête...";
