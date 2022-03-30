@@ -247,16 +247,6 @@ main .meta_article > article > ul > li {
     }
 }
 
-@media (max-width:500px) {
-    .coverAlbum {
-	width: 10rem;
-	height: 10rem;
-	border-radius: 7rem;	
-    }
-}
-
-
-
 /* ---------------------------------------------- */
 /* Tableau top ecoute styles */
 /* ---------------------------------------------- */

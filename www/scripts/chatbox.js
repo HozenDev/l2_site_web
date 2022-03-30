@@ -1,8 +1,9 @@
 window.onload = function () {
 
-    document.getElementById("submit_btn").addEventListener('click', makeRequest);
+    document.getElementById("submit_btn").addEventListener('click', sendMessage);
+    setInterval(getMessage, 1000);
 
-    function makeRequest() {
+    function getMessage() {
 	httpRequest = new XMLHttpRequest();
 
 	if (!httpRequest) {
@@ -10,12 +11,72 @@ window.onload = function () {
 	    return false;
 	}
 	
-	let messageToSend = document.getElementsByName("message")[0].value;
+	let dest = '/htbin/chatget.py';
+	
+	httpRequest.onreadystatechange = xhrGetRequestDone;
+	httpRequest.open('GET', dest);
+	httpRequest.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded');
+	httpRequest.send();
+    }
+
+    function xhrGetRequestDone() {
+	if (this.readyState === XMLHttpRequest.DONE) {
+	    if (this.status === 200) {
+		let response = JSON.parse(this.responseText);
+		printNewMessage(response);
+	    }
+	}
+    }
+
+    function printNewMessage(response) {
+
+	let boxMessage = document.getElementById("get_message");
+	boxMessage.innerHTML = "";
+
+	for (message of response) {	
+	    let liMessage = document.createElement("li");
+	    liMessage.classList.add("message");
+
+	    let pMessage = document.createElement("p");
+	    let pDate = document.createElement("p");
+	    let pTime = document.createElement("p");
+	    let pUser = document.createElement("p");
+
+	    pMessage.classList.add("p_msg");
+	    pDate.classList.add("p_date");
+	    pTime.classList.add("p_time");
+	    pUser.classList.add("p_user");
+
+	    liMessage.appendChild(pUser);
+	    liMessage.appendChild(pTime);
+	    liMessage.appendChild(pMessage);
+	    liMessage.appendChild(pDate);
+
+	    boxMessage.appendChild(liMessage);	
+
+	    pMessage.innerHTML = message.msg;
+	    pDate.innerHTML = message.date;
+	    pTime.innerHTML = message.time;
+	    pUser.innerHTML = message.user;
+	}
+	
+    }
+
+    
+    function sendMessage() {
+	httpRequest = new XMLHttpRequest();
+
+	if (!httpRequest) {
+	    alert('Abandon : Création d\'une requête XMLHTTP impossible');
+	    return false;
+	}
+	
+	let messageToSend = document.getElementsByName("usermsg")[0].value;
 	let dest = '/htbin/chatsend.py';
 	
 	let infoToPost = `msg=${messageToSend}`;
 	
-	httpRequest.onreadystatechange = alertContents;
+	httpRequest.onreadystatechange = xhrSendRequestDone;
 	httpRequest.open('POST', dest);
 
 	httpRequest.setRequestHeader('Content-Type', 'application/x-www-form-urlencoded');
@@ -23,7 +84,7 @@ window.onload = function () {
 	httpRequest.send(infoToPost);
     }
 
-    function alertContents() {
+    function xhrSendRequestDone() {
 	if (this.readyState === XMLHttpRequest.DONE) {
 	    if (this.status === 200) {
 		let response = JSON.parse(this.responseText);
@@ -33,5 +94,5 @@ window.onload = function () {
 		    "Un problème est survenu avec la requête...";
 	    }
 	}
-    }    
+    }
 }

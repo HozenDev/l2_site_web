@@ -1,0 +1,57 @@
+#chat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#chat > #send_message {
+    display: flex;
+    flex-direction: column;
+    margin: 2rem;
+    align-items: center;
+}
+
+#chat > #send_message > li {
+    text-align: center;
+    padding: 1rem;
+}
+
+#chat > #send_message > li > #submit_btn {
+    padding: 1rem;
+}
+    
+#chat > #get_message {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+
+    width: 80%;
+    height: 500px;
+    
+    overflow-y: scroll;
+    align-items: center;
+    margin: 2rem;
+}
+
+#chat > #get_message > .message {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    margin: 1rem;
+    background-color: gray;
+    border-radius: 1rem;
+    width: 90%;
+    padding: 2rem 1rem;
+}
+
+#chat > #get_message > .message > .p_user {
+    font-size: 150%;
+    color: gold;
+    font-variant-caps: small-caps;
+    transform: translateY(-100%);
+}
+
+#chat > #send_message input[type="text"] {
+    padding: 0.8rem .4rem;
+    width: 40em;
+}

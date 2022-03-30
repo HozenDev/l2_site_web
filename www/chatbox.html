@@ -6,6 +6,7 @@
 	<link rel="stylesheet" href="./style/reset.css" type="text/css" media="screen" />
 	<link rel="stylesheet" href="./style/article.css" type="text/css"
 	      media="screen" />
+	<link rel="stylesheet" href="./style/chatbox.css" type="text/css" media="screen" />	
 	<script src="scripts/chatbox.js"></script>
 	<title> Connexion </title>
     </head>
@@ -33,27 +34,21 @@
 		<h1> Messagerie </h1>
 		<article>
 		    <h2> ChatBox </h2>
-		    <ul>
-			<li>
-			    <div id="chat">
-				<li>
-				    <p id="date"></p>
-				    <p id="time"></p>
-				    <p id="user"></p>
-				    <p id="msg"></p>
-				</li>
-			    </div>
-			</li>
-			<li>
-			    <input type="text" name="message"/>
-			</li>
-			<li>
-			    <button id="submit_btn" type="button">
-				Envoyer
-			    </button>
-			    <p id="submit_log"> </p>
-			</li>
-		    </ul>
+		    <div id="chat">
+			<ul id="get_message">
+			</ul>
+			<ul id="send_message">
+			    <li>
+				<input type="text" name="usermsg"/>
+			    </li>
+			    <li>
+				<button id="submit_btn" type="button">
+				    Envoyer
+				</button>
+				<p id="submit_log"> </p>
+			    </li>
+			</ul>			
+		    </div>
 		</article>
 	    </article>
 	</main>
