@@ -1,8 +1,8 @@
 footer {
     background-color: rgba(0, 0, 0, 0.6);
     border-top: 4px solid black;
+    right:0;
     left: 0;
-    right: 0; 
 }
 
 footer:hover .foot {

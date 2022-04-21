@@ -1,7 +1,41 @@
 window.onload = function () {
+
+    let userName = document.getElementsByName("username")[0];
+    let userPwd = document.getElementsByName("userpwd")[0];
     
     document.getElementById("submit_btn").addEventListener('click', makeRequest);
 
+    let eyePwd = document.getElementById("eye_pwd");
+    eyePwd.addEventListener('click', togglePassword);
+    
+    function togglePassword() {
+	let typeOfPassword = userPwd.getAttribute("type") === "password" ? "text" : "password";
+	userPwd.setAttribute("type", typeOfPassword);
+
+	eyePwd.innerHTML = "";
+	if (userPwd.getAttribute("type") === "password") {
+	    eyePwd.innerHTML = '<i>&#xf070;</i>';
+	}
+	else {
+	    eyePwd.innerHTML = '<i>&#xf06e;</i>';
+	}
+    }
+    
+    // Key Listener for ENTER in username input and userpwd input
+    
+    userName.addEventListener('keypress', function (e) {
+	if (e.key === 'Enter') {
+	    makeRequest();
+	}
+    });
+    userPwd.addEventListener('keypress', function (e) {
+	if (e.key === 'Enter') {
+	    makeRequest();
+	}
+    });
+
+    userName.focus();
+    
     function makeRequest() {
 	httpRequest = new XMLHttpRequest();
 
@@ -10,11 +44,9 @@ window.onload = function () {
 	    return false;
 	}
 	
-	let userName = document.getElementsByName("username")[0].value;
-	let userPwd = document.getElementsByName("userpwd")[0].value;
 	let dest = '/htbin/login.py';
 	
-	let infoToPost = `username=${userName}&userpwd=${userPwd}`;
+	let infoToPost = `username=${userName.value}&userpwd=${userPwd.value}`;
 	
 	httpRequest.onreadystatechange = alertContents;
 	httpRequest.open('POST', dest);

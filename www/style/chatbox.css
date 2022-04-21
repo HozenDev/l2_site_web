@@ -44,22 +44,31 @@
     padding: 0 1rem;
     align-items: center;
     box-shadow: 0 0 .3rem black;
-    transition: box-shadow .4s;    
+    transition: box-shadow .4s;
+    transition: width .2s;    
 }
 
 #chat > #get_message > .message:hover {
     box-shadow: -1px 2px .4rem rgba(0, 0, 0, 0.8);
+    width: 95%;
     transition: box-shadow .4s;
+    transition: width .2s;
 }
 
 #chat > #get_message > .message:hover > .p_user {
-    font-size: 200%;
+    font-size: 150%;
+    transition: all .4s;
+}
+
+#chat > #get_message > .message:hover > .p_msg {
+    padding: 3rem;
+    font-size: 120%;
     transition: all .4s;
 }
 
 #chat > #get_message > .message > .p_user {
     flex: 1 1 20%;
-    font-size: 150%;
+    font-size: 125%;
     font-weight: 600;    
     color: black;
     font-variant-caps: small-caps;
@@ -70,18 +79,24 @@
     word-wrap: break-word;
 }
 
+#chat > #get_message > .message {
+    word-break: break-word;
+}
+
 #chat > #get_message > .message > .p_msg {
     flex: 1 1 60%;
     font-size: 100%;
-    padding: 2rem 2rem;
+    padding: 2rem;
     margin-right: 1rem;
     background-color: #dedcd1;
     order: 2;
-    box-shadow: 0 0 .5rem rgba(0, 0, 0, 0.6);    
+    box-shadow: 0 0 .5rem rgba(0, 0, 0, 0.6);
+    transition: padding .4s;    
 }
 
 #chat > #get_message > .message > .p_date {
     flex: 1 1 10%;
+    font-size: 80%;
     text-align: right;
     order: 3;
     color: white;
@@ -97,4 +112,8 @@
 #chat > #send_message input[type="text"] {
     padding: 0.8rem .4rem;
     width: 40em;
+}
+
+#chat > #send_message #submit_log {
+    padding: 1rem;
 }

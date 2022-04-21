@@ -1,8 +1,18 @@
 window.onload = function () {
 
+    let userMsg = document.getElementsByName("usermsg")[0];
+
     document.getElementById("submit_btn").addEventListener('click', sendMessage);
     getMessage();
+
+    // Nous avons fait le choix de ne pas activer la relance de requête par intervalle
+    // car très peu de sites le font pour actualiser les conversations (Twitter, Instagram, ...)
+    
     // setInterval(getMessage, 2000);
+    
+    userMsg.value = "Ecrivez un message...";
+    userMsg.focus();
+    userMsg.select();
     
     function getMessage() {
 	httpRequest = new XMLHttpRequest();
@@ -72,10 +82,9 @@ window.onload = function () {
 	    return false;
 	}
 	
-	let messageToSend = document.getElementsByName("usermsg")[0].value;
 	let dest = '/htbin/chatsend.py';
 	
-	let infoToPost = `msg=${messageToSend}`;
+	let infoToPost = `msg=${userMsg.value}`;
 	
 	httpRequest.onreadystatechange = xhrSendRequestDone;
 	httpRequest.open('POST', dest);
@@ -91,7 +100,7 @@ window.onload = function () {
 		let response = JSON.parse(this.responseText);
 		document.getElementById('submit_log').innerHTML = response.msg;
 
-		document.getElementsByName("usermsg")[0].value = "";
+		userMsg.value = "";
 		getMessage();
 		
 	    } else {

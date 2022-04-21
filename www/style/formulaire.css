@@ -64,12 +64,16 @@ form > ul > li > p {
     text-align: center;
 }
 
+form > ul > li > #eye_pwd {
+    display: inline-block;
+}
+
 form > ul > li #submit_btn {
     padding: 1rem 2rem;
     font-size: 1.5rem;
     border-radius: 1rem;
     border: 0;
-    box-shadow: 0 0 0.2rem black;
+    box-shadow: 0 0 .5rem black;
     transition: .4s;
 }
 

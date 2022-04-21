@@ -1,5 +1,4 @@
-window.onload = function () {
-    
+window.onload = function () {    
 
     let lastName = document.getElementsByName("lastname")[0];
     let firstName = document.getElementsByName("firstname")[0];
@@ -16,8 +15,23 @@ window.onload = function () {
     userEmail.addEventListener('input', check_useremail);
 
     let submitButton = document.getElementById("submit_btn");
-    
+    let eyePwd = document.getElementById("eye_pwd");
+
+    eyePwd.addEventListener('click', togglePassword);
     submitButton.addEventListener('click', check_form);
+    
+    function togglePassword() {
+	let typeOfPassword = userPwd.getAttribute("type") === "password" ? "text" : "password";
+	userPwd.setAttribute("type", typeOfPassword);
+
+	eyePwd.innerHTML = "";
+	if (userPwd.getAttribute("type") === "password") {
+	    eyePwd.innerHTML = '<i>&#xf070;</i>';
+	}
+	else {
+	    eyePwd.innerHTML = '<i>&#xf06e;</i>';
+	}
+    }
     
     function check_lastname(){
 	if (lastName.value == "") {

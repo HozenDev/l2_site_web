@@ -5,8 +5,3 @@
 
 /* footer style */
 @import url("footer.css");
-
-html {
-    scroll-behavior: smooth;
-    font-family: sans-serif;    
-}

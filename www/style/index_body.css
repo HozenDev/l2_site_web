@@ -1,6 +1,11 @@
+html {
+    scroll-behavior: smooth;
+    font-family: sans-serif;;
+}
+
 body {
-    background-image: url("../img/index_background.jpg");
-    background-attachment: fixed;
+    background: url(../img/index_background.jpg) no-repeat center center fixed;
+    background-size: cover;
 }
 
 .menu-nav {
@@ -65,7 +70,7 @@ body {
     border-radius: 0 2rem 2rem 0;
     max-width: 0;
     overflow: hidden;
-    position: relative;    
+    position: relative;
 }
 
 .menu .categorie:hover ul {
@@ -135,3 +140,37 @@ p {
     text-align: justify;
 }
 
+@media (max-width: 850px) {
+    .subindex {
+	display: none;
+    }
+    .subindex.accueil {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	transition: background-color .4s;    
+    }
+}
+
+@media (max-width: 500px) {
+    .menu {
+	justify-content: center;
+    }
+    .logo {
+	display: none;
+    }
+    .menu .categorie {
+	flex-direction: column;
+	margin: 2rem 0;
+    }
+    .menu .categorie ul {
+	max-width: 100%;
+	border-radius: 0 0 2rem 2rem;
+    }
+    .menu .title {
+	border-radius: 2rem 2rem 0 0;
+    }
+    .menu .categorie:hover .title {
+	border-radius: 2rem 2rem 0 0;
+    }
+}
